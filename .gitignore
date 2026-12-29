@@ -10,6 +10,5 @@ npm-debug.log
 .idea
 
 # env files
-.env
-.env.*
 !.env.example
+config.bat
