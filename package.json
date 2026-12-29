@@ -7,7 +7,7 @@
   "scripts": {
     "guard": "node scripts/git-guard.mjs",
     "guard:install": "node scripts/git-guard.mjs install",
-    "start": "node app.js"
+    "start": "node init && node app.js"
   },
   "keywords": [],
   "author": "",
